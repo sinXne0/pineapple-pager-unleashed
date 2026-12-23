@@ -36,6 +36,7 @@ Valid categories (matching the Pager's payload roots):
 | `user/reconnaissance` | `/root/payloads/user/reconnaissance/<name>/` |
 | `user/exfiltration` | `/root/payloads/user/exfiltration/<name>/` |
 | `user/general` | `/root/payloads/user/general/<name>/` |
+| `user/games` | `/root/payloads/user/games/<name>/` |
 | `recon/access_point` | `/root/payloads/recon/access_point/<name>/` |
 | `recon/client` | `/root/payloads/recon/client/<name>/` |
 | `alerts/<type>` | `/root/payloads/alerts/<type>/<name>/` |

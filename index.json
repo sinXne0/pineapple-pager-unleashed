@@ -86,6 +86,13 @@
       "name": "ftkrack",
       "title": "FTKRACK - 802.11r Fast Transition Key Reinstallation",
       "category": "user/interception"
+    },
+    {
+      "pr": 17,
+      "name": "ashbound",
+      "title": "ASHBOUND - The Hollow Crown (Neon Depths)",
+      "category": "user/games",
+      "desc": "Dark fantasy action dungeon crawler with ten neon depths, three heroes, bosses, loot, shops and local saves"
     }
   ]
 }
