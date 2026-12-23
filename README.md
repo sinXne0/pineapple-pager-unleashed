@@ -58,6 +58,7 @@ The number is the PR that added the payload and stays with it forever.
 | 14 | NULLGATE | Unauthenticated root RCE against UniFi OS consoles (CVE-2026-34908/34909/34910): secret-store dump and owner-token forge |
 | 15 | ELRSJACK | ELRS 900M link credential recovery via the Mesh Mod SX1262: FHSS seed + binding phrase, bench-only probe |
 | 16 | FTKRACK | 802.11r Fast Transition key reinstallation (CVE-2017-13082): replay a captured FT reassociation request and confirm AP PTK/TK reinstall from CCMP PN reuse |
+| 17 | ASHBOUND | Original dark fantasy action dungeon crawler with ten Neon Depths, three heroes, bosses, loot, shops and save checkpoints |
 
 Install #10 with:
 
@@ -121,6 +122,21 @@ It confirms a key reinstallation only from an accepted replay write plus a
 status-0 response for the same station plus per-(AP, station, TID) CCMP PN reuse.
 No Mesh Mod or extra hardware is needed. No live 802.11r AP/client or Pager
 hardware was available during development; all validation was mocked.
+
+Install #17 with:
+
+```sh
+scp -r payloads/user/games/ashbound \
+  root@172.16.52.1:/root/payloads/user/games/
+ssh root@172.16.52.1 'chmod +x /root/payloads/user/games/ashbound/payload.sh /root/payloads/user/games/ashbound/pagerctl.sh /root/payloads/user/games/ashbound/main.py'
+```
+
+ASHBOUND is a complete offensively styled action dungeon crawler for the Pager
+(480×222): three hero classes, ten Neon Depths, horde waves, bosses, hidden
+runes, gear, shops, potions and checkpoint saves. It uses the bundled PAGERCTL
+library and offline ctypes/libffi runtime, so no extra packages are required on
+Pager 2.0.0. Launch and clean exit were verified on hardware; all classes,
+floors and menu states were host-rendered.
 
 ---
 
